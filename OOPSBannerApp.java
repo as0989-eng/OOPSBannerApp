@@ -2,7 +2,7 @@ class OOPSBannerApp
 {
     public static void main() 
     {
-        String banner = String.join("\n",
+        String[] banner = {
             "*********   *********   *********  *********",
             "*       *   *       *   *       *  *        ",
             "*       *   *       *   *       *  *        ",
@@ -10,8 +10,11 @@ class OOPSBannerApp
             "*       *   *       *   *                  *",
             "*       *   *       *   *                  *",
             "*********   *********   *          *********"
-        );
+        };
 
-        System.out.println(banner);
+        for (int i = 0; i < banner.length; i++) 
+        {
+            System.out.println(banner[i]);
+        }
     }
 }
